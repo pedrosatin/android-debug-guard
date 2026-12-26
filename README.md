@@ -4,10 +4,10 @@ DebugGuard is an Android app for developers whose bank or government app refuses
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/img/app-dark.png">
-  <img src="docs/img/app-light.png" width="270" alt="DebugGuard main screen with the state of developer mode, USB and Wi-Fi debugging and animation scales, and the buttons to apply the safe profile, pause and restore">
+  <img src="docs/img/app-light.png" width="300" alt="DebugGuard main screen with the state of developer mode, USB and Wi-Fi debugging and animation scales, and the buttons to apply the safe profile, pause, restore and select the protected apps">
 </picture>
 
-<sub>Screen from version 1.1.0. The app is in Portuguese.</sub>
+<sub>Screen from version 1.5.5. The app is in Portuguese.</sub>
 
 - **Runs by itself on Samsung.** A One UI routine fires when the app opens, and ADB comes back after you leave.
 - **You choose the apps.** Gov.br, CAIXA, FGTS and Nubank are selected by default.
